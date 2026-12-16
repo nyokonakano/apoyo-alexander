@@ -16,10 +16,15 @@
 </header>
 <section class="card">
   <div class="progress-top">
-    <div><div class="big" id="total">S/ 0</div><div class="muted">recaudados de <span id="meta"></span></div></div>
-    <div class="muted"><span id="nDon">0</span> donaciones verificadas</div>
+    <div class="big" id="total">S/ 0</div>
   </div>
-  <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="barA"><i id="bar"></i></div>
+
+  <!-- Elementos conservados para el funcionamiento de JavaScript -->
+  <span id="meta" style="display:none"></span>
+  <span id="nDon" style="display:none"></span>
+  <div id="barA" style="display:none">
+    <i id="bar"></i>
+  </div>
 </section>
 <section class="card">
   <h2>Cómo donar</h2>
